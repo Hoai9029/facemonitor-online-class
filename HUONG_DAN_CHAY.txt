@@ -1,0 +1,25 @@
+HUONG DAN CHAY HE THONG GIAM SAT TAP TRUNG & DIEM DANH SINH VIEN (FaceMonitor)
+==============================================================================
+
+Yeu cau san tren may:
+- XAMPP (Apache + MySQL)
+- Python 3.10 hoac 3.11
+
+BUOC 1: Giai nen vao htdocs cua XAMPP
+- Giai nen thu muc "face-monitor" vao: C:\xampp\htdocs\face-monitor
+
+BUOC 2: Import Co so du lieu (chi lam 1 lan dau)
+- Mo XAMPP Control Panel -> Bam Start cho Apache va MySQL.
+- Mo trinh duyet vao: http://localhost/phpmyadmin/
+- Chon tab "Import" -> Chon file "database.sql" -> Bam "Import".
+
+BUOC 3: Cai thu vien Python (chi lam 1 lan dau)
+- Mo PowerShell / CMD trong thu muc C:\xampp\htdocs\face-monitor
+- Chay 2 lenh sau:
+    python -m venv venv
+    .\venv\Scripts\pip install -r requirements.txt
+
+CACH CHAY MOI LAN SU DUNG:
+1. Bat Apache va MySQL trong XAMPP.
+2. Nhap dup file "start_ai.bat" (lan dau cho ~1 phut de tai model AI).
+3. Mo trinh duyet vao: http://localhost/face-monitor/web/
